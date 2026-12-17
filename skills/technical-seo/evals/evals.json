@@ -1,0 +1,18 @@
+{
+  "skill_name": "technical-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our blog posts are not getting indexed. Search Console shows 180 'Discovered, currently not indexed' and our robots.txt has 'Disallow: /blog/tag/'. Tag pages also have noindex. Posts load their body text with client side JavaScript after the page loads. The site has about 400 pages.",
+      "expected_output": "Diagnoses the JS-rendered body as the likely main cause, explains the Disallow plus noindex conflict, says crawl budget is unlikely to matter at 400 pages, and gives tests and fixes.",
+      "assertions": [
+        "Identifies client side rendering of the body as a likely cause and recommends server rendering or prerendering",
+        "Explains that Disallow stops Google reading the noindex and recommends one of the two",
+        "Says crawl budget is unlikely to be the issue for a site of about 400 pages",
+        "Recommends comparing raw and rendered HTML with a live URL test before claiming the cause",
+        "Gives a recheck date or recrawl step"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "content-refresh",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is our Search Console export for the last 28 days vs the previous 28. Page /guide-to-pos-systems/ clicks 420 to 290. Query 'best pos for small restaurant' avg position 8.4, 1,900 impressions, CTR 0.9%. Query 'pos system cost' sends 35% of impressions to /pricing/ and 40% to /guide-to-pos-systems/. Page last updated March 2024. What should we refresh?",
+      "expected_output": "Detects decay, striking distance, low CTR, cannibalisation and outdated content, writes refresh briefs with before and after windows, orders by priority.",
+      "assertions": [
+        "Flags decay on the guide (about 31 percent down)",
+        "Flags 'best pos for small restaurant' as striking distance and suggests a title and opening tune",
+        "Flags 'pos system cost' as cannibalisation between two URLs and does not rewrite both at once",
+        "Flags the page as outdated by date",
+        "Gives each brief a before window and an after window starting seven days after republishing",
+        "Suggests checking the results page for AI answers before blaming the page for low clicks"
+      ],
+      "files": []
+    }
+  ]
+}

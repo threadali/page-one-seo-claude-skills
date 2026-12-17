@@ -1,0 +1,19 @@
+{
+  "skill_name": "content-brief",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a content brief for the keyword 'how long do solar panels last' for a Texas solar installer's blog. The parent pillar is /solar-panels/. Goal is leads. You cannot browse live results right now.",
+      "expected_output": "Says live results were not read and asks for them to be pasted or lowers confidence, names the obvious angle, offers two to four unique angles with a recommendation for the person to pick, an evidence plan with proof types, links to the parent, title, meta, answer first and a length range.",
+      "assertions": [
+        "Does not invent search results or competitor pages, and says the results were not read live",
+        "Names the obvious angle and offers two to four unique angle options with one recommended, for the person to pick",
+        "Gives an evidence plan that assigns a proof type to key claims, or marks them as needing proof",
+        "Plans an internal link up to /solar-panels/ with an exact anchor",
+        "Gives a title of 50 to 60 characters, a meta description and a 40 to 60 word answer first block",
+        "Gives a length range, not a single number"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "page-one-seo",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude SEO skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "page-one-seo",
+      "source": "./",
+      "description": "Get to page one with Claude SEO skills and agents for technical audits, content briefs, topic clusters, schema, local SEO and reporting. Install once and ask Claude Code to audit, plan or write.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/page-one-seo-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["seo", "technical seo", "site audit", "keyword research", "topical map", "content brief", "schema", "local seo", "link building", "seo reporting"]
+    }
+  ]
+}

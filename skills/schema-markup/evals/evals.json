@@ -1,0 +1,19 @@
+{
+  "skill_name": "schema-markup",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the JSON-LD for our product page. Product: Trailblazer 2 hiking boot, price 129.99 USD, in stock, SKU TB2-BLK, 4.6 stars from 212 reviews shown on the page, free shipping in the US, 30 day returns. Our site is example-boots.com.",
+      "expected_output": "A valid Product JSON-LD with offers, shipping, return policy, aggregateRating from visible reviews, stable @id, plus validation steps.",
+      "assertions": [
+        "Outputs valid JSON-LD with Product type, name, image and sku",
+        "Includes an Offer with price, priceCurrency and availability",
+        "Includes shipping details and a merchant return policy",
+        "Includes aggregateRating 4.6 with 212 reviews and notes it must match the visible page",
+        "Uses a stable @id",
+        "Tells the person to validate with a rich result test and a schema validator"
+      ],
+      "files": []
+    }
+  ]
+}

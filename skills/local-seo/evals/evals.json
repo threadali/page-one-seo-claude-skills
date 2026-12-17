@@ -1,0 +1,19 @@
+{
+  "skill_name": "local-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I run a plumbing business in Leeds. I go to customers' homes, no shop. My Google profile is called 'Leeds Plumber Emergency 24/7 Best Plumbing' and I have 11 reviews. Competitors in the map pack have 80 to 150. How do I get into the map pack?",
+      "expected_output": "Treats it as a service area business, warns against keyword stuffed name, sets exact NAP, profile completion, review engine, service area pages, realistic distance expectations.",
+      "assertions": [
+        "Identifies it as a service area business and says to hide the address and list real service areas",
+        "Warns that the keyword stuffed name breaks guidelines and risks suspension, and recommends the real name",
+        "Recommends one exact name, address and phone everywhere",
+        "Gives a repeatable review ask and replies to every review, without buying or gating reviews",
+        "Sets realistic expectations about distance and review gap",
+        "Gives a 30, 60 and 90 day plan"
+      ],
+      "files": []
+    }
+  ]
+}

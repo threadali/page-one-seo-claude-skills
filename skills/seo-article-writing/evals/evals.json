@@ -1,0 +1,19 @@
+{
+  "skill_name": "seo-article-writing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the article from this brief. Topic: solar panel lifespan in Texas. Scope: covers how long panels last, what wears them, how heat affects them, how to extend life. Leaves out pricing. H2s: What is the lifespan of a solar panel? How do solar panels degrade? Does Texas heat shorten panel life? How can you make panels last longer? FAQ. Links: /solar-panels/ anchor 'solar panels for Texas homes'. Length 900 to 1,400 words.",
+      "expected_output": "A draft that answers first, stays in scope, uses the given link and anchor, avoids hedged facts and AI tone, and lists facts needing a source rather than inventing them.",
+      "assertions": [
+        "Opens with a direct answer of about 40 to 60 words",
+        "Keeps the given H2 order and leaves out pricing",
+        "Uses the internal link with the exact anchor given",
+        "Does not invent studies, quotes or unsourced statistics; marks facts needing a source",
+        "Avoids filler openers and stock AI words",
+        "The article body, not counting any note to the person after it, stays within 900 to 1,400 words"
+      ],
+      "files": []
+    }
+  ]
+}

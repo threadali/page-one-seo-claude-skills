@@ -1,0 +1,19 @@
+{
+  "skill_name": "topical-map",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a topical map for a site about home solar panels that sells installation in Texas. We have 6 pages now: home, about, contact, pricing, installation, financing. Search Console shows 'solar panel cost texas' with 2,400 impressions and 30 clicks, landing on /pricing/ at position 14.",
+      "expected_output": "Starts from the six live pages and the Search Console lead, gives each group a fate (improve, new, section, leave out), plans pillars and supporting pages with one parent each, and puts fixes to existing pages first in the publish order.",
+      "assertions": [
+        "Inventories the existing pages and gives each a fate instead of planning duplicates",
+        "Treats the 'solar panel cost texas' query on /pricing/ at position 14 as an improve the existing page row, ordered early",
+        "Gives every row exactly one parent and plans supporting pages linking up to a pillar",
+        "Notes for new pillars something the business can add that ranking pages lack",
+        "Orders fixes to existing pages and pillars before supporting pages",
+        "Marks volume it does not have as not counted or signal instead of inventing numbers"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "internal-linking",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have a pillar page /crm-for-small-business/ and 14 blog posts about CRM. Only 2 posts link to the pillar and 3 posts have no internal links pointing to them at all. Plan our internal links.",
+      "expected_output": "Asks for or uses the live sitemap, gives each target one anchor, links every post up to the pillar and the pillar down to every post, fixes orphans, keeps a per thousand words budget, avoids generic anchors.",
+      "assertions": [
+        "Uses only live URLs and does not guess post URLs it was not given, or asks for the sitemap",
+        "Gives each target one anchor and never the same anchor for two targets",
+        "Links every post up to the pillar and the pillar down to every post",
+        "Fixes the three orphan posts with links in",
+        "Avoids generic anchors such as click here",
+        "Presents links as suggestions to confirm before editing"
+      ],
+      "files": []
+    }
+  ]
+}

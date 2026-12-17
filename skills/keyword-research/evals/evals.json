@@ -1,0 +1,19 @@
+{
+  "skill_name": "keyword-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Do keyword research for a company that sells commercial espresso machines to cafes in the UK. I have Search Console access but no paid keyword tool.",
+      "expected_output": "Starts from the seed, gathers from autocomplete, people also ask, related searches, competitor sitemaps and Search Console, groups by intent with the three tests, separates navigational, marks volume not counted.",
+      "assertions": [
+        "Uses a seed such as commercial espresso machine and traces keywords to it",
+        "Gathers from several free sources including Search Console queries",
+        "Groups keywords by intent and the question they answer, not by look alike wording, and assigns each group to one page",
+        "Marks volume as not counted instead of inventing numbers",
+        "Checks or flags cannibalisation and separates navigational brand queries",
+        "Presents the result as suggestions for the person to confirm"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "link-building",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "A site offered us a guest post for $150 with a dofollow link and exact match anchor 'best accounting software'. Their domain score is 62, the domain is 5 months old, they get 300 visits a month, and their recent posts link to casino, crypto and CBD sites. Should we take it?",
+      "expected_output": "Fails the prospect on multiple automatic fails, explains paid dofollow and exact match risk, suggests earned alternatives.",
+      "assertions": [
+        "Rejects the prospect",
+        "Names the young domain with a high score as not believable",
+        "Names the low traffic against the high score as a red flag",
+        "Names the outbound links to casino and crypto sites as a link farm sign",
+        "Explains that a paid followed link breaks policy and must be sponsored or nofollow, warning once and letting the client decide",
+        "Advises against an exact match anchor and suggests earned link options"
+      ],
+      "files": []
+    }
+  ]
+}

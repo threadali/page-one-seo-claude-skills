@@ -1,0 +1,20 @@
+{
+  "skill_name": "content-qa",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "QA this draft before we publish. Title: 'Solar Panels: Everything You Need To Know About Them In 2026 And Beyond For Homeowners' (88 chars). Meta: 'Learn about solar.' H2s: Why choose us? What is a solar panel? FAQ. How do panels work? Body says 'our study shows 73% of panels last 30 years' with no data, and 'many homeowners save money'. Author: Admin. Internal links: 'click here' to /pricing/.",
+      "expected_output": "Fails the title and meta, the unproven study claim, the vague amount, the Admin author and the generic anchor, and returns the draft now.",
+      "assertions": [
+        "Fails the title for length over 60 characters",
+        "Fails the meta description as too short",
+        "Fails the 'our study shows 73%' claim as unproven evidence",
+        "Flags 'many' without a number",
+        "Flags 'Admin' as a missing named author",
+        "Flags the generic 'click here' anchor",
+        "Gives a one line verdict to return the draft"
+      ],
+      "files": []
+    }
+  ]
+}

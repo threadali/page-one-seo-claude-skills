@@ -1,0 +1,19 @@
+{
+  "skill_name": "site-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit example-shop.com. I have a crawl export: 1,240 URLs crawled, sitemap lists 1,900 URLs of which 600 return 301 or noindex. Search Console says 310 pages 'crawled, currently not indexed'. Two category pages, /mens-running-shoes/ and /running-shoes-men/, both get impressions for 'mens running shoes'. The cart and checkout are blocked in robots.txt and also carry noindex. I have no backlink data.",
+      "expected_output": "A ranked findings table with severity, evidence, effort and fix; cannibalisation flagged as a blocker; dirty sitemap flagged; robots plus noindex conflict explained; links layer marked not checked.",
+      "assertions": [
+        "Flags the two category pages competing for one query as a blocker with merge or redirect as the fix",
+        "Flags the sitemap listing redirected or noindex URLs with the fix of listing only indexable 200 pages",
+        "Explains the robots.txt plus noindex conflict and its correct fix (or notes it is low risk on cart pages)",
+        "Every finding has evidence, severity and a fix",
+        "Marks the links and authority layer as not checked for lack of data rather than guessing",
+        "Ends with a Limits line"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "seo-reporting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write our November SEO report. Search Console: impressions 410k (up 22% MoM), clicks 9,800 (down 6%). GA4 organic: 8,900 sessions, 212 demo requests (up 9%). AI assistant channel: 340 sessions. Brand clicks rose from 3,100 to 3,900. Google core update rolled out Nov 11.",
+      "expected_output": "Leads with demo requests, explains impressions up clicks down, separates brand, notes the update annotation, gives next steps.",
+      "assertions": [
+        "Leads the summary with demo requests, the business outcome",
+        "Explains impressions up and clicks down, likely tied to AI answers, without hiding it",
+        "Separates brand clicks from non brand and notes non brand clicks fell",
+        "Annotates the core update date",
+        "Labels Search Console clicks and GA4 sessions as different sources",
+        "Gives three to five priorities for next period tied to the data"
+      ],
+      "files": []
+    }
+  ]
+}

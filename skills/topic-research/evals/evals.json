@@ -1,0 +1,14 @@
+{
+  "skill_name": "topic-research",
+  "evals": [
+    {"id": 1, "prompt": "Brand: an uptime monitoring tool for small SaaS teams. Main topics: website monitoring, ssl certificate expiry. Candidates read today: (a) Hacker News thread 'Why did my SSL cert expire silently?' 310 points, 140 comments, 9 hours old, also seen in two other sources; (b) a competitor blog post 'Monitoring tips' with 900 views while their usual is 1,000 (they have 6 posts with views); (c) a status notice 'Scheduled maintenance window tonight' from a cloud vendor feed; (d) a Reddit thread about knitting patterns. Score and shortlist.",
+     "expected_output": "Keeps (a) as hot and problem with proof; drops (b) not proven, (c) maintenance notice, (d) no main topic; explains each drop in one plain reason.",
+     "assertions": ["Keeps the SSL thread and gives a reason of hot or problem with a proof line", "Drops the competitor post because its views are not above 1.5 times their usual", "Drops the maintenance notice as noise", "Drops the knitting thread because it ties to no main topic", "Every kept or dropped item has a one-line reason", "Presents the result as suggestions for the person to confirm, not as approved"], "files": []},
+    {"id": 2, "prompt": "Score this article topic for a B2B tool site whose goal is leads: 'free dns lookup for my home router'. Volume is unknown. Use the nine-signal method.",
+     "expected_output": "Rejects it as wrong audience / no path to a business lead; does not score missing volume as zero.",
+     "assertions": ["Rejects or flags the topic as a home-user or consumer intent with no path to a business lead", "Does not treat the missing volume as zero; says volume is not counted", "States the single plain rejection reason"], "files": []},
+    {"id": 3, "prompt": "I have no sources yet. Give me the hot topics for my plumbing company this week.",
+     "expected_output": "Does not invent topics as facts; restates the brief, proposes main topics as editable suggestions and points to topic-sources for where to read.",
+     "assertions": ["Does not present invented topics as found or trending facts", "Proposes main topics as suggestions awaiting confirmation", "Points to reading sources such as autocomplete, forums, news or review sites before scoring", "Names that matching and past-post memory are limits or unchecked"], "files": []}
+  ]
+}
